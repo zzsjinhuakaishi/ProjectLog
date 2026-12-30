@@ -1,0 +1,12 @@
+node_modules/
+.env*
+.projectlog/
+.sites-runtime/
+.wrangler/
+*.sqlite*
+*.db
+*.log
+.DS_Store
+dist/
+.openai/
+.ProjectLog.*.tmp

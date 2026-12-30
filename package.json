@@ -1,0 +1,22 @@
+{
+  "name": "projectlog",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node ProjectLog.mjs --open",
+    "test": "node build.mjs && node app/match-check.mjs && node app/restore-check.mjs && node --test portable/test.mjs portable/conversations.test.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "1.31.0",
+    "react": "19.2.6",
+    "react-dom": "19.2.6"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.0"
+  }
+}
